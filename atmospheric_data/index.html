@@ -1,0 +1,2076 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://slcs-jsc.github.io/jurassic/atmospheric_data/">
+      
+      
+        <link rel="prev" href="../running/">
+      
+      
+        <link rel="next" href="../radiance_data/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Atmospheric data - JURASSIC</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#atmospheric-data" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="JURASSIC" class="md-header__button md-logo" aria-label="JURASSIC" data-md-component="logo">
+      
+  <img src="../img/JURASSIC_320px.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            JURASSIC
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Atmospheric data
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/slcs-jsc/jurassic" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="JURASSIC" class="md-nav__button md-logo" aria-label="JURASSIC" data-md-component="logo">
+      
+  <img src="../img/JURASSIC_320px.png" alt="logo">
+
+    </a>
+    JURASSIC
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/slcs-jsc/jurassic" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Introduction
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Physical background
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../retrieval_theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Retrieval theory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model assumptions & limitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User manual
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User manual
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quickstart
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../running/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running JURASSIC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atmospheric data
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atmospheric data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-of-the-atmospheric-data-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose of the atmospheric data file
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#file-format-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File format selection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ascii-format-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII format rules
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#units-and-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Units and conventions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#column-layout-default-ascii-format" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Column layout (default ASCII format)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trace-gas-volume-mixing-ratios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trace gas volume mixing ratios
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aerosol-and-cloud-extinction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aerosol and cloud extinction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optional-cloud-layer-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: cloud layer parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optional-surface-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: surface parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#netcdf-format" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        netCDF format
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example-schematic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example (schematic)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consistency-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consistency requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generating-climatological-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generating climatological profiles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related pages
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../radiance_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Radiance data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lookup_tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spectroscopic data & LUTs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diagnostics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagnostics & logs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced usage
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Advanced usage
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../parallelization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parallelization (MPI/OpenMP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hpc_workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HPC workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance tuning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../validation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scientific validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer manual
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Developer manual
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../code-development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code development & contributions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../code_structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../building/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Building from source
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testing & code quality
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../profiling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Profiling & benchmarking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Further information
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Further information
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../references/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-of-the-atmospheric-data-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose of the atmospheric data file
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#file-format-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File format selection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ascii-format-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII format rules
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#units-and-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Units and conventions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#column-layout-default-ascii-format" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Column layout (default ASCII format)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trace-gas-volume-mixing-ratios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trace gas volume mixing ratios
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aerosol-and-cloud-extinction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aerosol and cloud extinction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optional-cloud-layer-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: cloud layer parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optional-surface-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: surface parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#netcdf-format" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        netCDF format
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example-schematic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example (schematic)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consistency-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consistency requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generating-climatological-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generating climatological profiles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related pages
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="atmospheric-data">Atmospheric data</h1>
+<p>This page describes the atmospheric input data used by JURASSIC. In the
+example projects this is typically an ASCII file named <code>atm.tab</code>, but
+JURASSIC can also read and write atmospheric profiles in netCDF format.
+The atmospheric data file defines the thermodynamic and compositional
+state of the atmosphere used for radiative transfer and retrieval
+calculations.</p>
+<p>In JURASSIC, the atmospheric data represent the <strong>model state</strong>, while
+observation geometry and radiances are handled separately (see
+<a href="../radiance_data/">Observation and radiance files</a>).</p>
+<hr />
+<h2 id="purpose-of-the-atmospheric-data-file">Purpose of the atmospheric data file</h2>
+<p>The atmospheric data file provides vertical profiles of:</p>
+<ul>
+<li>pressure</li>
+<li>temperature</li>
+<li>trace gas volume mixing ratios</li>
+<li>optional aerosol or cloud extinction parameters</li>
+</ul>
+<p>These profiles are assumed to be horizontally homogeneous along each
+ray path. They are interpolated internally to the ray-tracing grid
+during radiative transfer calculations.</p>
+<hr />
+<h2 id="file-format-selection">File format selection</h2>
+<p>The format of the atmospheric data file is selected via the control
+parameter:</p>
+<ul>
+<li><code>ATMFMT</code></li>
+</ul>
+<p>The <strong>default ASCII format</strong> is selected with:</p>
+<pre><code class="language-text">ATMFMT = 1
+</code></pre>
+<p>This is the format used in the example projects distributed with
+JURASSIC and is described first below.</p>
+<p>JURASSIC also supports:</p>
+<ul>
+<li><code>ATMFMT = 2</code> for the compact binary format used by JURASSIC,</li>
+<li><code>ATMFMT = 3</code> for netCDF files.</li>
+</ul>
+<p>The netCDF format is useful for workflows that manage many atmospheric
+profiles in one file, for example shared-input or retrieval workflows
+that select profiles by index.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><code>ATMFMT = 2</code> selects the JURASSIC C binary format. It was implemented
+for workflows where file-I/O performance is critical, because reading
+and writing ASCII tables can be much slower than binary I/O. For new
+workflows, users are generally encouraged to use the netCDF format
+instead.</p>
+</div>
+<hr />
+<h2 id="ascii-format-rules">ASCII format rules</h2>
+<ul>
+<li>The file is a plain-text ASCII table.</li>
+<li>Columns are separated by spaces or tabs.</li>
+<li>Header lines are optional; if present, they must not start with a
+  valid numeric value in the first column.</li>
+<li>Each row corresponds to one vertical grid point.</li>
+</ul>
+<hr />
+<h2 id="units-and-conventions">Units and conventions</h2>
+<p>The atmospheric readers expect the following units:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>time</td>
+<td>s</td>
+</tr>
+<tr>
+<td>altitude (<code>z</code>)</td>
+<td>km</td>
+</tr>
+<tr>
+<td>longitude, latitude</td>
+<td>deg</td>
+</tr>
+<tr>
+<td>pressure (<code>p</code>)</td>
+<td>hPa</td>
+</tr>
+<tr>
+<td>temperature (<code>t</code>)</td>
+<td>K</td>
+</tr>
+<tr>
+<td>volume mixing ratio</td>
+<td>ppv</td>
+</tr>
+<tr>
+<td>extinction (<code>k</code>)</td>
+<td>km⁻¹</td>
+</tr>
+</tbody>
+</table>
+<p>These conventions are consistent with the internal JURASSIC data
+structures and example workflows.</p>
+<hr />
+<h2 id="column-layout-default-ascii-format">Column layout (default ASCII format)</h2>
+<p>For each vertical level, the atmospheric file contains the following
+columns:</p>
+<ol>
+<li><code>time</code>  </li>
+<li><code>z</code> – altitude  </li>
+<li><code>lon</code> – longitude  </li>
+<li><code>lat</code> – latitude  </li>
+<li><code>p</code> – pressure  </li>
+<li><code>t</code> – temperature  </li>
+<li><code>q[0] ... q[NG-1]</code> – volume mixing ratios for each emitter  </li>
+<li><code>k[0] ... k[NW-1]</code> – extinction coefficients for each spectral window  </li>
+</ol>
+<p>The total number of columns is therefore:</p>
+<pre><code class="language-text">6 + NG + NW
+</code></pre>
+<p>where:</p>
+<ul>
+<li><code>NG</code> is the number of emitters defined via <code>EMITTER[i]</code>,</li>
+<li><code>NW</code> is the number of spectral windows.</li>
+</ul>
+<hr />
+<h2 id="trace-gas-volume-mixing-ratios">Trace gas volume mixing ratios</h2>
+<p>The number and order of trace gas columns must match the emitters
+defined in the control file:</p>
+<pre><code class="language-text">NG = 2
+EMITTER[0] = CO2
+EMITTER[1] = H2O
+</code></pre>
+<p>In this case, the atmospheric file must contain exactly two VMR columns,
+in the same order.</p>
+<hr />
+<h2 id="aerosol-and-cloud-extinction">Aerosol and cloud extinction</h2>
+<p>The vertically resolved <code>k[iw][ip]</code> extinction coefficients are
+provided per spectral window <code>iw</code>. Detector channels use the coefficient
+of their assigned <code>WINDOW[id]</code>. If this extinction is not used, the
+corresponding columns should still be present and set to zero.</p>
+<p>Extinction values are assumed to be vertically distributed and are
+applied along the ray path during radiative transfer calculations.</p>
+<hr />
+<h2 id="optional-cloud-layer-parameters">Optional: cloud layer parameters</h2>
+<p>With <code>NCL &gt; 0</code>, the simplified cloud layer adds these profile-level
+quantities to the ASCII atmospheric data:</p>
+<ul>
+<li><code>clz</code> (km): cloud center altitude;</li>
+<li><code>cldz</code> (km): Gaussian vertical width, rather than a bounded layer thickness;</li>
+<li><code>clk[icl]</code> (km⁻¹): cloud extinction coefficient at wavenumber
+  <code>CLNU[icl]</code> (cm⁻¹).</li>
+</ul>
+<p>The model interpolates <code>clk</code> to detector channels and multiplies it by
+<code>exp[-0.5 × ((z - clz) / cldz)²]</code> before adding it to the profile
+extinction. This term is active when <code>cldz &gt; 0</code>.</p>
+<p>These cloud-layer values are written on every row in the standard ASCII
+output, even though they represent profile-level parameters. When
+reading ASCII input, JURASSIC uses the values from the first row.</p>
+<p>If these options are not used, the corresponding parameters should be
+disabled in the control file and omitted from the atmospheric data.</p>
+<hr />
+<h2 id="optional-surface-parameters">Optional: surface parameters</h2>
+<p>With <code>NSF &gt; 0</code>, the atmospheric data also contain profile-level surface
+temperature <code>sft</code> (K) and dimensionless emissivity <code>sfeps[isf]</code> at
+<code>SFNU[isf]</code> (cm⁻¹). The model linearly interpolates emissivity to
+detector channels. If <code>NSF = 0</code>, channel emissivity is 1 and the surface
+temperature is taken from the atmospheric temperature at the lowest
+profile altitude. With <code>NSF &gt; 0</code>, <code>sft</code> is used when positive; otherwise
+the atmospheric boundary temperature is used.</p>
+<p>As with the cloud-layer parameters, the standard ASCII writer appends
+these values on every row, but the ASCII reader consumes them from the
+first row only.</p>
+<p>Surface radiance is controlled separately by <code>SFTYPE</code>; see
+<a href="../configuration/#surface-treatment">Surface treatment</a>. With <code>NSF = 0</code>,
+these surface fields are omitted even though the default <code>SFTYPE = 2</code>
+still allows emission from the lower atmospheric boundary.</p>
+<hr />
+<h2 id="netcdf-format">netCDF format</h2>
+<p>For <code>ATMFMT = 3</code>, JURASSIC expects a netCDF file with a profile
+dimension and a level dimension. A single file may contain several
+profiles; applications select the desired zero-based profile index when
+reading the file.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>A major advantage of the netCDF format is that many atmospheric
+profiles can be stored in a single file. This avoids many of the
+file-system problems that can occur when large runs are organized as
+thousands of directories containing small ASCII files.</p>
+</div>
+<p>The standard JURASSIC writer creates the dimensions:</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>profile</code></td>
+<td>atmospheric profile index</td>
+</tr>
+<tr>
+<td><code>level</code></td>
+<td>vertical grid level</td>
+</tr>
+</tbody>
+</table>
+<p>The variable <code>nlev</code> gives the number of valid vertical levels for each
+profile. Variables that depend on height use the dimensions
+<code>profile, level</code>; profile-level cloud and surface parameters use only
+the <code>profile</code> dimension.</p>
+<p>The required core variables are:</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Unit</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nlev</code></td>
+<td>1</td>
+<td>number of vertical levels</td>
+</tr>
+<tr>
+<td><code>time</code></td>
+<td>s</td>
+<td>time in seconds since 2000-01-01, 00:00 UTC</td>
+</tr>
+<tr>
+<td><code>z</code></td>
+<td>km</td>
+<td>altitude</td>
+</tr>
+<tr>
+<td><code>lon</code></td>
+<td>degrees_east</td>
+<td>longitude</td>
+</tr>
+<tr>
+<td><code>lat</code></td>
+<td>degrees_north</td>
+<td>latitude</td>
+</tr>
+<tr>
+<td><code>p</code></td>
+<td>hPa</td>
+<td>pressure</td>
+</tr>
+<tr>
+<td><code>t</code></td>
+<td>K</td>
+<td>temperature</td>
+</tr>
+</tbody>
+</table>
+<p>Trace-gas variables are named exactly as the emitters in the control
+file. For example:</p>
+<pre><code class="language-text">NG = 2
+EMITTER[0] = CO2
+EMITTER[1] = H2O
+</code></pre>
+<p>requires netCDF variables named <code>CO2</code> and <code>H2O</code>, both in units of
+volume mixing ratio (<code>ppv</code>). The order is still defined by the control
+file, but the netCDF reader finds the data by variable name.</p>
+<p>Extinction variables are named by spectral window:</p>
+<pre><code class="language-text">ext_win_0
+ext_win_1
+...
+ext_win_&lt;NW-1&gt;
+</code></pre>
+<p>The number of variables must match <code>NW</code>.</p>
+<p>If cloud-layer parameters are enabled with <code>NCL &gt; 0</code>, the netCDF file
+must also contain:</p>
+<ul>
+<li><code>cld_z</code> for cloud-layer height in km,</li>
+<li><code>cld_dz</code> for cloud-layer depth in km,</li>
+<li><code>cld_k_&lt;wavenumber&gt;</code> for cloud-layer extinction at each <code>CLNU[i]</code>.</li>
+</ul>
+<p>For example, <code>CLNU[0] = 800.0000</code> corresponds to a variable named
+<code>cld_k_800.0000</code>.</p>
+<p>If surface parameters are enabled with <code>NSF &gt; 0</code>, the netCDF file must
+also contain:</p>
+<ul>
+<li><code>srf_t</code> for surface temperature in K,</li>
+<li><code>srf_eps_&lt;wavenumber&gt;</code> for surface emissivity at each <code>SFNU[i]</code>.</li>
+</ul>
+<p>For example, <code>SFNU[0] = 925.0000</code> corresponds to a variable named
+<code>srf_eps_925.0000</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The control file and the netCDF file must describe the same
+quantities. In particular, <code>NG</code>, <code>EMITTER[i]</code>, <code>NW</code>, <code>NCL</code>, <code>CLNU[i]</code>,
+<code>NSF</code>, and <code>SFNU[i]</code> determine which netCDF variables JURASSIC will
+look for.</p>
+</div>
+<p>A compact <code>ncdump -h</code>-style skeleton for <code>NG = 2</code>, <code>NW = 1</code>, <code>NCL = 2</code>,
+<code>CLNU = [800, 900]</code> cm⁻¹, <code>NSF = 2</code>, and <code>SFNU = [925, 975]</code> cm⁻¹
+could look like:</p>
+<pre><code class="language-text">netcdf atm {
+dimensions:
+  profile = UNLIMITED ;
+  level = 121 ;
+
+variables:
+  int nlev(profile) ;
+    nlev:long_name = &quot;number of vertical levels&quot; ;
+    nlev:units = &quot;1&quot; ;
+
+  double time(profile, level) ;
+    time:units = &quot;s&quot; ;
+  double z(profile, level) ;
+    z:units = &quot;km&quot; ;
+  double lon(profile, level) ;
+    lon:units = &quot;degrees_east&quot; ;
+  double lat(profile, level) ;
+    lat:units = &quot;degrees_north&quot; ;
+  double p(profile, level) ;
+    p:units = &quot;hPa&quot; ;
+  double t(profile, level) ;
+    t:units = &quot;K&quot; ;
+
+  double CO2(profile, level) ;
+    CO2:units = &quot;ppv&quot; ;
+  double H2O(profile, level) ;
+    H2O:units = &quot;ppv&quot; ;
+
+  double ext_win_0(profile, level) ;
+    ext_win_0:units = &quot;km**-1&quot; ;
+
+  double cld_z(profile) ;
+    cld_z:units = &quot;km&quot; ;
+  double cld_dz(profile) ;
+    cld_dz:units = &quot;km&quot; ;
+  double cld_k_800.0000(profile) ;
+    cld_k_800.0000:units = &quot;km**-1&quot; ;
+  double cld_k_900.0000(profile) ;
+    cld_k_900.0000:units = &quot;km**-1&quot; ;
+
+  double srf_t(profile) ;
+    srf_t:units = &quot;K&quot; ;
+  double srf_eps_925.0000(profile) ;
+    srf_eps_925.0000:units = &quot;1&quot; ;
+  double srf_eps_975.0000(profile) ;
+    srf_eps_975.0000:units = &quot;1&quot; ;
+}
+</code></pre>
+<p>Cloud and surface variables are only required when the corresponding
+options are enabled in the control file. Nonempty <code>CLNU</code> and <code>SFNU</code>
+grids require at least two points; the parser rejects <code>NCL = 1</code> and
+<code>NSF = 1</code>.</p>
+<hr />
+<h2 id="example-schematic">Example (schematic)</h2>
+<p>For <code>NG = 2</code> emitters and <code>NW = 1</code> spectral window, a single profile row
+might look like:</p>
+<pre><code class="language-text">time   z    lon   lat    p      t      q_CO2      q_H2O      k_win0
+0.0    0.0  0.0   50.0   1013.0  288.0  4.2e-4    7.0e-3     0.0
+</code></pre>
+<hr />
+<h2 id="consistency-requirements">Consistency requirements</h2>
+<p>When preparing atmospheric data files, ensure that:</p>
+<ul>
+<li>the number of gas columns matches <code>NG</code>,</li>
+<li>the number of extinction columns matches <code>NW</code>,</li>
+<li>units are consistent with the lookup tables,</li>
+<li>the vertical range covers all ray paths used in the simulation.</li>
+</ul>
+<p>Inconsistent atmospheric input is a common source of runtime errors or
+unexpected results.</p>
+<hr />
+<h2 id="generating-climatological-profiles">Generating climatological profiles</h2>
+<p>Atmospheric profiles can also be generated from climatological data
+instead of being prepared externally:</p>
+<pre><code class="language-bash">./climatology &lt;ctl&gt; &lt;atm_out&gt; [KEY VALUE ...]
+</code></pre>
+<p>The tool builds pressure, temperature, and trace-gas profiles on the
+time (<code>T0</code>, <code>T1</code>, <code>DT</code>), latitude (<code>CLIM_LAT</code>), and altitude grid
+(<code>CLIM_Z0</code>, <code>CLIM_Z1</code>, <code>CLIM_DZ</code>) given in the control file (or
+overridden via <code>KEY VALUE</code> pairs) and writes the result as a standard
+JURASSIC atmospheric file that can subsequently be used by <code>formod</code>,
+<code>kernel</code>, the retrieval tools, and any other application that reads
+atmospheric profiles.</p>
+<ul>
+<li>By default (<code>CLIM_FILE = -</code>) the built-in JURASSIC climatology is used.</li>
+<li>Setting <code>CLIM_FILE</code> to a JuMACS netCDF file uses its model pressure,
+  temperature, and mapped trace-gas fields where available.</li>
+</ul>
+<p>See <a href="../configuration/">Configuration</a> for the detailed climatology
+behavior, including gas mapping and the treatment of altitudes above the
+top of the JuMACS products.</p>
+<hr />
+<h2 id="summary">Summary</h2>
+<p>The atmospheric data file defines the thermodynamic and compositional
+state of the atmosphere used by JURASSIC. It is independent of the
+observation geometry and radiance data and should be prepared carefully
+to ensure physically meaningful and numerically stable results. The
+ASCII format is convenient for small examples and inspection, while the
+netCDF format is better suited to multi-profile workflows.</p>
+<hr />
+<h2 id="related-pages">Related pages</h2>
+<ul>
+<li><a href="../configuration/">Configuration</a></li>
+<li><a href="../radiance_data/">Observation and radiance files</a></li>
+<li><a href="../lookup_tables/">Spectroscopic data &amp; LUTs</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
